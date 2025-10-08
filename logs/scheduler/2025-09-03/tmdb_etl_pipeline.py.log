@@ -1,0 +1,352 @@
+[2025-09-03T10:44:19.050+0000] {processor.py:157} INFO - Started process (PID=3089) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:44:19.053+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:44:19.056+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:44:19.055+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:44:21.166+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:44:22.049+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:44:22.048+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-09-03T10:44:22.100+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:44:22.100+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-09-03T10:44:22.140+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:44:22.140+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-09-03T10:44:22.143+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:44:22.142+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T10:44:22.242+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:44:22.240+0000] {dag.py:2963} INFO - Creating ORM DAG for tmdb_etl_pipeline
+[2025-09-03T10:44:22.307+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:44:22.306+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-01T00:00:00+00:00, run_after=2024-09-02T00:00:00+00:00
+[2025-09-03T10:44:22.412+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 3.367 seconds
+[2025-09-03T10:44:53.491+0000] {processor.py:157} INFO - Started process (PID=3154) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:44:53.547+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:44:53.559+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:44:53.558+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:44:55.078+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:44:55.152+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:44:55.151+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T10:44:55.212+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:44:55.211+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-01T00:00:00+00:00, run_after=2024-09-02T00:00:00+00:00
+[2025-09-03T10:44:55.269+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 1.799 seconds
+[2025-09-03T10:45:26.476+0000] {processor.py:157} INFO - Started process (PID=3213) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:45:26.489+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:45:26.497+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:45:26.496+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:45:35.391+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:45:49.691+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:45:49.676+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T10:45:49.931+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:45:49.931+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-01T00:00:00+00:00, run_after=2024-09-02T00:00:00+00:00
+[2025-09-03T10:45:50.069+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 23.720 seconds
+[2025-09-03T10:46:20.608+0000] {processor.py:157} INFO - Started process (PID=3290) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:46:20.617+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:46:20.634+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:46:20.623+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:46:23.517+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:46:23.579+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:46:23.578+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T10:46:23.683+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:46:23.683+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-01T00:00:00+00:00, run_after=2024-09-02T00:00:00+00:00
+[2025-09-03T10:46:23.798+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 3.270 seconds
+[2025-09-03T10:46:54.198+0000] {processor.py:157} INFO - Started process (PID=3354) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:46:54.200+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:46:54.202+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:46:54.201+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:46:55.594+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:46:55.655+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:46:55.653+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T10:46:55.700+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:46:55.699+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-01T00:00:00+00:00, run_after=2024-09-02T00:00:00+00:00
+[2025-09-03T10:46:55.755+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 1.563 seconds
+[2025-09-03T10:47:26.888+0000] {processor.py:157} INFO - Started process (PID=3414) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:47:26.893+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:47:26.901+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:47:26.897+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:47:43.188+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:47:44.410+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:47:44.409+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T10:47:44.627+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:47:44.626+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-01T00:00:00+00:00, run_after=2024-09-02T00:00:00+00:00
+[2025-09-03T10:47:44.993+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 18.111 seconds
+[2025-09-03T10:48:26.054+0000] {processor.py:157} INFO - Started process (PID=3468) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:48:26.069+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:48:26.074+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:48:26.073+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:48:29.099+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:48:29.293+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:48:29.292+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T10:48:29.394+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:48:29.383+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-01T00:00:00+00:00, run_after=2024-09-02T00:00:00+00:00
+[2025-09-03T10:48:29.498+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 3.467 seconds
+[2025-09-03T10:49:06.384+0000] {processor.py:157} INFO - Started process (PID=3530) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:49:06.400+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:49:06.420+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:49:06.408+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:49:42.821+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:49:38.767+0000] {timeout.py:68} ERROR - Process timed out, PID: 3530
+[2025-09-03T10:49:42.972+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:49:42.885+0000] {dagbag.py:346} ERROR - Failed to import: /opt/airflow/dags/tmdb_etl_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 342, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/tmdb_etl_pipeline.py", line 5, in <module>
+    import pandas as pd
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/__init__.py", line 141, in <module>
+    from pandas.io.api import (
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/io/api.py", line 6, in <module>
+    from pandas.io.excel import (
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/io/excel/__init__.py", line 1, in <module>
+    from pandas.io.excel._base import (
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/io/excel/_base.py", line 29, in <module>
+    from pandas._libs.parsers import STR_NA_VALUES
+  File "<frozen importlib._bootstrap>", line 389, in parent
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/utils/timeout.py", line 69, in handle_timeout
+    raise AirflowTaskTimeout(self.error_message)
+airflow.exceptions.AirflowTaskTimeout: DagBag import timeout for /opt/airflow/dags/tmdb_etl_pipeline.py after 30.0s.
+Please take a look at these docs to improve your DAG import time:
+* https://airflow.apache.org/docs/apache-airflow/2.7.3/best-practices.html#top-level-python-code
+* https://airflow.apache.org/docs/apache-airflow/2.7.3/best-practices.html#reducing-dag-complexity, PID: 3530
+[2025-09-03T10:49:42.981+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:49:43.923+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 37.598 seconds
+[2025-09-03T10:51:18.560+0000] {processor.py:157} INFO - Started process (PID=3617) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:51:18.569+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:51:18.573+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:51:18.572+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:51:19.378+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:51:19.622+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:51:19.622+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T10:51:19.679+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:51:19.676+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-01T00:00:00+00:00, run_after=2024-09-02T00:00:00+00:00
+[2025-09-03T10:51:19.783+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 1.235 seconds
+[2025-09-03T10:51:59.711+0000] {processor.py:157} INFO - Started process (PID=3669) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:51:59.726+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:51:59.731+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:51:59.730+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:52:04.403+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:52:04.462+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:52:04.461+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T10:52:04.559+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:52:04.559+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-01T00:00:00+00:00, run_after=2024-09-02T00:00:00+00:00
+[2025-09-03T10:52:04.683+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 4.993 seconds
+[2025-09-03T10:52:35.064+0000] {processor.py:157} INFO - Started process (PID=3728) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:52:35.074+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:52:35.078+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:52:35.077+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:52:37.199+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:52:37.278+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:52:37.277+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T10:52:37.366+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:52:37.366+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-01T00:00:00+00:00, run_after=2024-09-02T00:00:00+00:00
+[2025-09-03T10:52:37.435+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 2.379 seconds
+[2025-09-03T10:53:10.737+0000] {processor.py:157} INFO - Started process (PID=3793) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:53:10.752+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:53:10.781+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:53:10.764+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:53:40.815+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:53:40.811+0000] {timeout.py:68} ERROR - Process timed out, PID: 3793
+[2025-09-03T10:53:40.899+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:53:40.820+0000] {dagbag.py:346} ERROR - Failed to import: /opt/airflow/dags/tmdb_etl_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 342, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/tmdb_etl_pipeline.py", line 5, in <module>
+    import pandas as pd
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/__init__.py", line 48, in <module>
+    from pandas.core.api import (
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/core/api.py", line 27, in <module>
+    from pandas.core.arrays import Categorical
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/core/arrays/__init__.py", line 1, in <module>
+    from pandas.core.arrays.arrow import ArrowExtensionArray
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/core/arrays/arrow/__init__.py", line 1, in <module>
+    from pandas.core.arrays.arrow.array import ArrowExtensionArray
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/core/arrays/arrow/array.py", line 77, in <module>
+    import pyarrow.compute as pc
+  File "/home/airflow/.local/lib/python3.8/site-packages/pyarrow/compute.py", line 95, in <module>
+    from pyarrow import _compute_docstrings
+  File "<frozen importlib._bootstrap>", line 991, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 971, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 914, in _find_spec
+  File "<frozen importlib._bootstrap_external>", line 1407, in find_spec
+  File "<frozen importlib._bootstrap_external>", line 1379, in _get_spec
+  File "<frozen importlib._bootstrap_external>", line 1509, in find_spec
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/dag_processing/manager.py", line 470, in _exit_gracefully
+    self.log.debug("Current Stacktrace is: %s", "\n".join(map(str, inspect.stack())))
+  File "/usr/local/lib/python3.8/inspect.py", line 1526, in stack
+    return getouterframes(sys._getframe(1), context)
+  File "/usr/local/lib/python3.8/inspect.py", line 1503, in getouterframes
+    frameinfo = (frame,) + getframeinfo(frame, context)
+  File "/usr/local/lib/python3.8/inspect.py", line 1477, in getframeinfo
+    lines, lnum = findsource(frame)
+  File "/usr/local/lib/python3.8/inspect.py", line 792, in findsource
+    module = getmodule(object, file)
+  File "/usr/local/lib/python3.8/inspect.py", line 745, in getmodule
+    if ismodule(module) and hasattr(module, '__file__'):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/utils/timeout.py", line 69, in handle_timeout
+    raise AirflowTaskTimeout(self.error_message)
+airflow.exceptions.AirflowTaskTimeout: DagBag import timeout for /opt/airflow/dags/tmdb_etl_pipeline.py after 30.0s.
+Please take a look at these docs to improve your DAG import time:
+* https://airflow.apache.org/docs/apache-airflow/2.7.3/best-practices.html#top-level-python-code
+* https://airflow.apache.org/docs/apache-airflow/2.7.3/best-practices.html#reducing-dag-complexity, PID: 3793
+[2025-09-03T10:53:40.903+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:53:41.118+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 30.458 seconds
+[2025-09-03T10:55:03.776+0000] {processor.py:157} INFO - Started process (PID=57) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:55:03.792+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:55:03.837+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:55:03.834+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:55:10.824+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:55:11.338+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:55:11.327+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T10:55:11.953+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:55:11.953+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-11T00:00:00+00:00, run_after=2024-09-12T00:00:00+00:00
+[2025-09-03T10:55:12.178+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 8.585 seconds
+[2025-09-03T10:55:47.992+0000] {processor.py:157} INFO - Started process (PID=139) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:55:48.020+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:55:48.142+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:55:48.119+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:56:22.071+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:56:22.045+0000] {timeout.py:68} ERROR - Process timed out, PID: 139
+[2025-09-03T10:56:22.141+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:56:22.079+0000] {dagbag.py:346} ERROR - Failed to import: /opt/airflow/dags/tmdb_etl_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 342, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/tmdb_etl_pipeline.py", line 5, in <module>
+    import pandas as pd
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/__init__.py", line 48, in <module>
+    from pandas.core.api import (
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/core/api.py", line 47, in <module>
+    from pandas.core.groupby import (
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/core/groupby/__init__.py", line 1, in <module>
+    from pandas.core.groupby.generic import (
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/core/groupby/generic.py", line 77, in <module>
+    from pandas.core.frame import DataFrame
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/core/frame.py", line 182, in <module>
+    from pandas.core.generic import NDFrame
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/core/generic.py", line 179, in <module>
+    from pandas.core.window import (
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/core/window/__init__.py", line 1, in <module>
+    from pandas.core.window.ewm import (
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/core/window/ewm.py", line 11, in <module>
+    import pandas._libs.window.aggregations as window_aggregations
+  File "<frozen importlib._bootstrap>", line 389, in parent
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/utils/timeout.py", line 69, in handle_timeout
+    raise AirflowTaskTimeout(self.error_message)
+airflow.exceptions.AirflowTaskTimeout: DagBag import timeout for /opt/airflow/dags/tmdb_etl_pipeline.py after 30.0s.
+Please take a look at these docs to improve your DAG import time:
+* https://airflow.apache.org/docs/apache-airflow/2.7.3/best-practices.html#top-level-python-code
+* https://airflow.apache.org/docs/apache-airflow/2.7.3/best-practices.html#reducing-dag-complexity, PID: 139
+[2025-09-03T10:56:22.153+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:56:23.296+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 35.405 seconds
+[2025-09-03T10:56:54.043+0000] {processor.py:157} INFO - Started process (PID=197) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:56:54.057+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:56:54.083+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:56:54.082+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:57:24.240+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:57:24.234+0000] {timeout.py:68} ERROR - Process timed out, PID: 197
+[2025-09-03T10:57:24.276+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:57:24.248+0000] {dagbag.py:346} ERROR - Failed to import: /opt/airflow/dags/tmdb_etl_pipeline.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 342, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/tmdb_etl_pipeline.py", line 5, in <module>
+    import pandas as pd
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/__init__.py", line 48, in <module>
+    from pandas.core.api import (
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/core/api.py", line 47, in <module>
+    from pandas.core.groupby import (
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/core/groupby/__init__.py", line 1, in <module>
+    from pandas.core.groupby.generic import (
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/core/groupby/generic.py", line 77, in <module>
+    from pandas.core.frame import DataFrame
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/core/frame.py", line 182, in <module>
+    from pandas.core.generic import NDFrame
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/core/generic.py", line 169, in <module>
+    from pandas.core.methods.describe import describe_ndframe
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/core/methods/describe.py", line 43, in <module>
+    from pandas.io.formats.format import format_percentiles
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/io/formats/format.py", line 105, in <module>
+    from pandas.io.common import (
+  File "/home/airflow/.local/lib/python3.8/site-packages/pandas/io/common.py", line 21, in <module>
+    import mmap
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/utils/timeout.py", line 69, in handle_timeout
+    raise AirflowTaskTimeout(self.error_message)
+airflow.exceptions.AirflowTaskTimeout: DagBag import timeout for /opt/airflow/dags/tmdb_etl_pipeline.py after 30.0s.
+Please take a look at these docs to improve your DAG import time:
+* https://airflow.apache.org/docs/apache-airflow/2.7.3/best-practices.html#top-level-python-code
+* https://airflow.apache.org/docs/apache-airflow/2.7.3/best-practices.html#reducing-dag-complexity, PID: 197
+[2025-09-03T10:57:24.279+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:57:25.108+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 31.072 seconds
+[2025-09-03T10:57:26.306+0000] {processor.py:157} INFO - Started process (PID=209) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:57:26.320+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:57:26.322+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:57:26.322+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:57:29.712+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:57:29.843+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:57:29.840+0000] {taskinstance.py:1939} ERROR - {'DAG Id': 'tmdb_etl_pipeline', 'Task Id': 'extract', 'Run Id': 'scheduled__2024-09-12T00:00:00+00:00', 'Hostname': '800a4b762985', 'External Executor Id': '35fece6c-0a5e-456a-bbed-c6b257452c64'}
+[2025-09-03T10:57:29.960+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:57:29.959+0000] {taskinstance.py:1400} INFO - Marking task as UP_FOR_RETRY. dag_id=tmdb_etl_pipeline, task_id=extract, execution_date=20240912T000000, start_date=20250903T105652, end_date=20250903T105729
+[2025-09-03T10:57:30.020+0000] {processor.py:790} INFO - Executed failure callback for <TaskInstance: tmdb_etl_pipeline.extract scheduled__2024-09-12T00:00:00+00:00 [up_for_retry]> in state up_for_retry
+[2025-09-03T10:57:31.197+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:57:31.196+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T10:57:31.378+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 5.106 seconds
+[2025-09-03T10:58:01.935+0000] {processor.py:157} INFO - Started process (PID=276) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:58:01.939+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:58:01.943+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:58:01.942+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:58:13.296+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:58:14.164+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:58:14.163+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T10:58:14.457+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 12.547 seconds
+[2025-09-03T10:58:25.216+0000] {processor.py:157} INFO - Started process (PID=307) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:58:25.228+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:58:25.241+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:58:25.235+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:58:28.285+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:58:28.384+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:58:28.383+0000] {taskinstance.py:1939} ERROR - {'DAG Id': 'tmdb_etl_pipeline', 'Task Id': 'transform', 'Run Id': 'scheduled__2024-09-14T00:00:00+00:00', 'Hostname': '800a4b762985', 'External Executor Id': '31d764ae-d330-4b53-8e41-611fd2d9974a'}
+[2025-09-03T10:58:28.510+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:58:28.508+0000] {taskinstance.py:1400} INFO - Marking task as UP_FOR_RETRY. dag_id=tmdb_etl_pipeline, task_id=transform, execution_date=20240914T000000, start_date=20250903T105810, end_date=20250903T105828
+[2025-09-03T10:58:28.577+0000] {processor.py:790} INFO - Executed failure callback for <TaskInstance: tmdb_etl_pipeline.transform scheduled__2024-09-14T00:00:00+00:00 [up_for_retry]> in state up_for_retry
+[2025-09-03T10:58:28.653+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:58:28.652+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T10:58:28.874+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 3.677 seconds
+[2025-09-03T10:58:59.339+0000] {processor.py:157} INFO - Started process (PID=372) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:58:59.347+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:58:59.349+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:58:59.348+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:59:00.538+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:59:00.614+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:59:00.606+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T10:59:06.275+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 6.942 seconds
+[2025-09-03T10:59:36.800+0000] {processor.py:157} INFO - Started process (PID=450) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:59:36.802+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T10:59:36.804+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:59:36.804+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:59:39.381+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T10:59:39.473+0000] {logging_mixin.py:154} INFO - [2025-09-03T10:59:39.472+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T10:59:39.723+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 2.929 seconds
+[2025-09-03T11:00:09.895+0000] {processor.py:157} INFO - Started process (PID=508) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:00:09.899+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T11:00:09.905+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:00:09.904+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:00:17.594+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:00:17.901+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:00:17.892+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T11:00:18.388+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 8.504 seconds
+[2025-09-03T11:00:57.896+0000] {processor.py:157} INFO - Started process (PID=590) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:00:57.899+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T11:00:57.912+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:00:57.901+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:01:04.620+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:01:04.721+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:01:04.720+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T11:01:04.887+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 7.009 seconds
+[2025-09-03T11:01:34.968+0000] {processor.py:157} INFO - Started process (PID=623) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:01:34.982+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T11:01:34.986+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:01:34.985+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:01:38.268+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:01:38.426+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:01:38.425+0000] {taskinstance.py:1939} ERROR - {'DAG Id': 'tmdb_etl_pipeline', 'Task Id': 'transform', 'Run Id': 'scheduled__2024-09-03T00:00:00+00:00', 'Hostname': '800a4b762985', 'External Executor Id': '7e8ca1c5-c060-465b-a464-09a44b15b6f7'}
+[2025-09-03T11:01:38.807+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:01:38.806+0000] {taskinstance.py:1400} INFO - Marking task as UP_FOR_RETRY. dag_id=tmdb_etl_pipeline, task_id=transform, execution_date=20240903T000000, start_date=20250903T110107, end_date=20250903T110138
+[2025-09-03T11:01:38.894+0000] {processor.py:790} INFO - Executed failure callback for <TaskInstance: tmdb_etl_pipeline.transform scheduled__2024-09-03T00:00:00+00:00 [up_for_retry]> in state up_for_retry
+[2025-09-03T11:01:38.991+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:01:38.977+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T11:01:39.148+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 4.212 seconds
+[2025-09-03T11:05:51.907+0000] {processor.py:157} INFO - Started process (PID=84) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:05:51.955+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T11:05:52.065+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:05:52.056+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:06:05.280+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:06:06.535+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:06:06.533+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-09-03T11:06:06.606+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:06:06.606+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-09-03T11:06:06.654+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:06:06.653+0000] {manager.py:499} INFO - Created Permission View: %s
+[2025-09-03T11:06:06.682+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:06:06.656+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T11:06:06.984+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:06:06.982+0000] {dag.py:2963} INFO - Creating ORM DAG for tmdb_etl_pipeline
+[2025-09-03T11:06:07.019+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:06:07.019+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-01T00:00:00+00:00, run_after=2024-09-02T00:00:00+00:00
+[2025-09-03T11:06:07.162+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 15.451 seconds
+[2025-09-03T11:06:45.239+0000] {processor.py:157} INFO - Started process (PID=141) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:06:45.243+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T11:06:45.254+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:06:45.253+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:06:47.577+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:06:48.379+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:06:48.378+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T11:06:48.453+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:06:48.452+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-01T00:00:00+00:00, run_after=2024-09-02T00:00:00+00:00
+[2025-09-03T11:06:48.520+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 3.287 seconds
+[2025-09-03T11:07:18.957+0000] {processor.py:157} INFO - Started process (PID=206) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:07:18.963+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T11:07:18.971+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:07:18.970+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:07:21.594+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:07:21.653+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:07:21.652+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T11:07:21.717+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:07:21.717+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-01T00:00:00+00:00, run_after=2024-09-02T00:00:00+00:00
+[2025-09-03T11:07:21.773+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 2.822 seconds
+[2025-09-03T11:07:53.073+0000] {processor.py:157} INFO - Started process (PID=264) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:07:53.139+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T11:07:53.283+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:07:53.273+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:08:01.781+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:08:01.879+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:08:01.878+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T11:08:01.959+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:08:01.958+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-01T00:00:00+00:00, run_after=2024-09-02T00:00:00+00:00
+[2025-09-03T11:08:02.039+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 9.141 seconds
+[2025-09-03T11:08:32.460+0000] {processor.py:157} INFO - Started process (PID=321) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:08:32.476+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T11:08:32.523+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:08:32.521+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:08:37.955+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:08:38.129+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:08:38.126+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T11:08:38.217+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:08:38.217+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-01T00:00:00+00:00, run_after=2024-09-02T00:00:00+00:00
+[2025-09-03T11:08:38.268+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 5.875 seconds
+[2025-09-03T11:09:08.911+0000] {processor.py:157} INFO - Started process (PID=380) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:09:08.929+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T11:09:08.982+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:09:08.979+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:09:24.743+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:09:24.901+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:09:24.899+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T11:09:24.985+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:09:24.985+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-01T00:00:00+00:00, run_after=2024-09-02T00:00:00+00:00
+[2025-09-03T11:09:25.050+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 16.252 seconds
+[2025-09-03T11:09:55.761+0000] {processor.py:157} INFO - Started process (PID=445) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:09:55.767+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T11:09:55.885+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:09:55.875+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:09:59.990+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:10:00.091+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:10:00.091+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T11:10:00.163+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:10:00.163+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-01T00:00:00+00:00, run_after=2024-09-02T00:00:00+00:00
+[2025-09-03T11:10:00.220+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 4.531 seconds
+[2025-09-03T11:10:31.107+0000] {processor.py:157} INFO - Started process (PID=503) to work on /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:10:31.124+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/tmdb_etl_pipeline.py for tasks to queue
+[2025-09-03T11:10:31.243+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:10:31.232+0000] {dagbag.py:536} INFO - Filling up the DagBag from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:10:39.850+0000] {processor.py:839} INFO - DAG(s) dict_keys(['tmdb_etl_pipeline']) retrieved from /opt/airflow/dags/tmdb_etl_pipeline.py
+[2025-09-03T11:10:39.924+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:10:39.923+0000] {dag.py:2941} INFO - Sync 1 DAGs
+[2025-09-03T11:10:39.990+0000] {logging_mixin.py:154} INFO - [2025-09-03T11:10:39.989+0000] {dag.py:3722} INFO - Setting next_dagrun for tmdb_etl_pipeline to 2024-09-02T00:00:00+00:00, run_after=2024-09-03T00:00:00+00:00
+[2025-09-03T11:10:40.070+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/tmdb_etl_pipeline.py took 9.064 seconds

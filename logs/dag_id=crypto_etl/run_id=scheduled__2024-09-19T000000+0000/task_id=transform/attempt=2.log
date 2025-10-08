@@ -1,0 +1,22 @@
+[2025-09-03T10:27:02.655+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: crypto_etl.transform scheduled__2024-09-19T00:00:00+00:00 [queued]>
+[2025-09-03T10:27:02.668+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: crypto_etl.transform scheduled__2024-09-19T00:00:00+00:00 [queued]>
+[2025-09-03T10:27:02.668+0000] {taskinstance.py:1361} INFO - Starting attempt 2 of 2
+[2025-09-03T10:27:02.684+0000] {taskinstance.py:1382} INFO - Executing <Task(PythonOperator): transform> on 2024-09-19 00:00:00+00:00
+[2025-09-03T10:27:02.695+0000] {standard_task_runner.py:57} INFO - Started process 507 to run task
+[2025-09-03T10:27:02.699+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'crypto_etl', 'transform', 'scheduled__2024-09-19T00:00:00+00:00', '--job-id', '85', '--raw', '--subdir', 'DAGS_FOLDER/crypto_etl_dag.py', '--cfg-path', '/tmp/tmp9owdomwn']
+[2025-09-03T10:27:02.701+0000] {standard_task_runner.py:85} INFO - Job 85: Subtask transform
+[2025-09-03T10:27:02.809+0000] {task_command.py:416} INFO - Running <TaskInstance: crypto_etl.transform scheduled__2024-09-19T00:00:00+00:00 [running]> on host 800a4b762985
+[2025-09-03T10:27:02.900+0000] {taskinstance.py:1662} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='crypto_etl' AIRFLOW_CTX_TASK_ID='transform' AIRFLOW_CTX_EXECUTION_DATE='2024-09-19T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2024-09-19T00:00:00+00:00'
+[2025-09-03T10:27:02.920+0000] {taskinstance.py:1937} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 192, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 209, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/crypto_etl_dag.py", line 24, in transform_data
+    prices = data['prices']
+KeyError: 'prices'
+[2025-09-03T10:27:02.939+0000] {taskinstance.py:1400} INFO - Marking task as FAILED. dag_id=crypto_etl, task_id=transform, execution_date=20240919T000000, start_date=20250903T102702, end_date=20250903T102702
+[2025-09-03T10:27:02.953+0000] {standard_task_runner.py:104} ERROR - Failed to execute job 85 for task transform ('prices'; 507)
+[2025-09-03T10:27:02.993+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 1
+[2025-09-03T10:27:03.022+0000] {taskinstance.py:2778} INFO - 0 downstream tasks scheduled from follow-on schedule check

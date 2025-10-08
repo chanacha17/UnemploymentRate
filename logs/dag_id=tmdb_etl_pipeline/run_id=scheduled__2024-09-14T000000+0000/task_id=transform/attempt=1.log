@@ -1,0 +1,9 @@
+[2025-09-03T10:58:10.662+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: tmdb_etl_pipeline.transform scheduled__2024-09-14T00:00:00+00:00 [queued]>
+[2025-09-03T10:58:10.701+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: tmdb_etl_pipeline.transform scheduled__2024-09-14T00:00:00+00:00 [queued]>
+[2025-09-03T10:58:10.703+0000] {taskinstance.py:1361} INFO - Starting attempt 1 of 2
+[2025-09-03T10:58:10.808+0000] {taskinstance.py:1382} INFO - Executing <Task(PythonOperator): transform> on 2024-09-14 00:00:00+00:00
+[2025-09-03T10:58:10.867+0000] {standard_task_runner.py:57} INFO - Started process 1492 to run task
+[2025-09-03T10:58:10.891+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'tmdb_etl_pipeline', 'transform', 'scheduled__2024-09-14T00:00:00+00:00', '--job-id', '270', '--raw', '--subdir', 'DAGS_FOLDER/tmdb_etl_pipeline.py', '--cfg-path', '/tmp/tmp_beu367a']
+[2025-09-03T10:58:10.904+0000] {standard_task_runner.py:85} INFO - Job 270: Subtask transform
+[2025-09-03T10:58:11.870+0000] {local_task_job_runner.py:228} INFO - Task exited with return code -9
+[2025-09-03T10:58:14.150+0000] {taskinstance.py:2778} INFO - 0 downstream tasks scheduled from follow-on schedule check

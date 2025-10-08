@@ -1,0 +1,3 @@
+[2025-09-03T10:58:00.062+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: crypto_etl.extract scheduled__2024-11-16T00:00:00+00:00 [queued]>
+[2025-09-03T10:58:00.263+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: crypto_etl.extract scheduled__2024-11-16T00:00:00+00:00 [queued]>
+[2025-09-03T10:58:00.274+0000] {taskinstance.py:1361} INFO - Starting attempt 2 of 2

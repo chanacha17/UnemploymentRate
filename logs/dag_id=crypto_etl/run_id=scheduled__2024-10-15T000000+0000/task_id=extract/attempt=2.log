@@ -1,0 +1,2 @@
+[2025-09-03T10:39:34.170+0000] {taskinstance.py:1149} INFO - Dependencies not met for <TaskInstance: crypto_etl.extract scheduled__2024-10-15T00:00:00+00:00 [failed]>, dependency 'Task Instance State' FAILED: Task is in the 'failed' state.
+[2025-09-03T10:39:34.269+0000] {local_task_job_runner.py:154} INFO - Task is not able to be run
