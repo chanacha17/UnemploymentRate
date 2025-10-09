@@ -42,10 +42,21 @@ def transform_data(**kwargs):
     # Convert VALUE to numeric if it's not already
     if 'VALUE' in df.columns:
         df['VALUE'] = pd.to_numeric(df['VALUE'], errors='coerce')
-    
+
     # Convert YEAR to integer if it's not already
     if 'YEAR' in df.columns:
         df['YEAR'] = pd.to_numeric(df['YEAR'], errors='coerce').astype('Int64')
+
+    # Data Cleansing: Remove leading numbers and symbols from REGION
+    import re
+    if 'REGION' in df.columns:
+        # ตัวอย่าง: '5) ภาคใต้' -> 'ภาคใต้'
+        df['REGION'] = df['REGION'].apply(lambda x: re.sub(r'^\s*\d+\)?\s*', '', str(x)))
+
+    # Remove SOURCE column if exists
+    if 'SOURCE' in df.columns:
+        df = df.drop('SOURCE', axis=1)
+        print("✅ Removed SOURCE column")
 
     # บันทึก CSV
     output_path = '/opt/airflow/data/thailand_statistics.csv'
